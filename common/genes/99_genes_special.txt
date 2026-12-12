@@ -1,0 +1,228 @@
+﻿#These special genes will not be part of a character's DNA.
+#The game can have hardcoded references to them and might use each of them differently
+special_genes = {
+	morph_genes = {
+
+		gene_shrink_body = {
+		    shrink_all = {
+		        index = 1
+		        male = {
+		            setting = { required_tags = "shrink_arms" attribute = "body_bs_shrink_arms" value = { min = 0.0 max = 1.0 }  }
+		       		setting = { required_tags = "shrink_legs" attribute = "body_bs_shrink_legs" value = { min = 0.0 max = 1.0 }  }
+		            setting = { required_tags = "shrink_chest" attribute = "body_bs_shrink_chest" value = { min = 0.0 max = 1.0 }  }
+		            setting = { required_tags = "shrink_belly" attribute = "body_bs_shrink_belly" value = { min = 0.0 max = 1.0 }  }
+		        }
+		        female = male
+		        boy = male
+		        girl = male
+		    }
+		}
+
+		decals = {
+			no_decal = {
+				index = 0
+				male = {}
+			}
+
+			wounded_01 = {
+				index = 1
+				male = {
+					decal = {
+						body_part = head
+						textures = {
+
+							diffuse = "gfx/models/portraits/decals/visual_traits/face_wounded_01_diffuse.dds"
+							normal = "gfx/models/portraits/decals/visual_traits/face_wounded_01_normal.dds"
+
+						}
+
+						blend_modes = {				 #overlay/replace/hard_light/multiply
+
+							diffuse = overlay
+							normal = overlay
+
+						}
+						priority = 0
+					}
+				}
+			}
+
+			wounded_02 = {
+				index = 2
+				male = {
+					decal = {
+						body_part = head
+						textures = {
+
+							diffuse = "gfx/models/portraits/decals/visual_traits/face_wounded_02_diffuse.dds"
+							normal = "gfx/models/portraits/decals/visual_traits/face_wounded_02_normal.dds"
+
+						}
+
+						blend_modes = {				 #overlay/replace/hard_light/multiply
+
+							diffuse = overlay
+							normal = overlay
+
+						}
+						priority = 0
+					}
+				}
+			}
+
+			wounded_03 = {
+				index = 3
+				male = {
+					decal = {
+						body_part = head
+						textures = {
+
+							diffuse = "gfx/models/portraits/decals/visual_traits/face_wounded_03_diffuse.dds"
+							normal = "gfx/models/portraits/decals/visual_traits/face_wounded_03_normal.dds"
+
+						}
+
+						blend_modes = {				 #overlay/replace/hard_light/multiply
+
+							diffuse = overlay
+							normal = overlay
+
+						}
+						priority = 0
+					}
+				}
+			}
+
+			wounded_04 = {
+				index = 4
+				male = {
+					decal = {
+						body_part = head
+						textures = {
+
+							diffuse = "gfx/models/portraits/decals/visual_traits/face_wounded_04_diffuse.dds"
+							normal = "gfx/models/portraits/decals/visual_traits/face_wounded_04_normal.dds"
+
+						}
+
+						blend_modes = {				 #overlay/replace/hard_light/multiply
+
+							diffuse = overlay
+							normal = overlay
+
+						}
+						priority = 0
+					}
+				}
+			}
+		}
+
+
+		pose = { # Keeping this gene because the game expects it to be there
+			# index = 3
+			# pose_01 = {
+			# 	index = 0
+			# 	male = {
+			# 		setting = { attribute = "pose_01"	value = { min = 0.0 max = 1.0 }	}
+			# 	}
+			# 	female = {
+			# 	}
+			# 	boy = {
+			# 	}
+			# 	girl = {
+			# 	}
+			# }
+
+			# pose_02 = {
+			# 	index = 1
+			# 	male = {
+			# 		setting = { attribute = "pose_02"	value = { min = 0.0 max = 1.0 }	}
+			# 	}
+			# 	female = {
+			# 	}
+			# 	boy = {
+			# 	}
+			# 	girl = {
+			# 	}
+			# }
+
+			# pose_03 = {
+			# 	index = 2
+			# 	male = {
+			# 		setting = { attribute = "pose_03"	value = { min = 0.0 max = 1.0 }	}
+			# 	}
+			# 	female = {
+			# 	}
+			# 	boy = {
+			# 	}
+			# 	girl = {
+			# 	}
+			# }
+
+			# pose_04 = {
+			# 	index = 3
+			# 	male = {
+			# 		setting = { attribute = "pose_04"	value = { min = 0.0 max = 1.0 }	}
+			# 	}
+			# 	female = {
+			# 	}
+			# 	boy = {
+			# 	}
+			# 	girl = {
+			# 	}
+			# }
+
+			# pose_05 = {
+			# 	index = 4
+			# 	male = {
+			# 		setting = { attribute = "pose_05"	value = { min = 0.0 max = 1.0 }	}
+			# 	}
+			# 	female = {
+			# 	}
+			# 	boy = {
+			# 	}
+			# 	girl = {
+			# 	}
+			# }
+
+			# pose_06 = {
+			# 	index = 5
+			# 	male = {
+			# 		setting = { attribute = "pose_06"	value = { min = 0.0 max = 1.0 }	}
+			# 	}
+			# 	female = {
+			# 	}
+			# 	boy = {
+			# 	}
+			# 	girl = {
+			# 	}
+			# }
+
+			# pose_07 = {
+			# 	index = 6
+			# 	male = {
+			# 		setting = { attribute = "pose_07"	value = { min = 0.0 max = 1.0 }	}
+			# 	}
+			# 	female = {
+			# 	}
+			# 	boy = {
+			# 	}
+			# 	girl = {
+			# 	}
+			# }
+
+			# pose_08 = {
+			# 	index = 7
+			# 	male = {
+			# 		setting = { attribute = "pose_08"	value = { min = 0.0 max = 1.0 }	}
+			# 	}
+			# 	female = {
+			# 	}
+			# 	boy = {
+			# 	}
+			# 	girl = {
+			# 	}
+			# }
+		}
+	}
+}

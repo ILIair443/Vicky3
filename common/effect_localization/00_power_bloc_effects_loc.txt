@@ -1,0 +1,81 @@
+﻿create_power_bloc = {
+	global = CREATE_POWER_BLOC
+	first = CREATE_POWER_BLOC_FIRST
+	third  = CREATE_POWER_BLOC_THIRD
+}
+
+join_power_bloc = {
+	global = JOIN_POWER_BLOC
+	first = JOIN_POWER_BLOC_FIRST
+	third  = JOIN_POWER_BLOC
+}
+
+add_principle = {
+	global = ADD_PRINCIPLE_POWER_BLOC
+	third = ADD_PRINCIPLE_POWER_BLOC_THIRD
+}
+
+remove_principle = {
+	global = REMOVE_PRINCIPLE_POWER_BLOC
+	third = REMOVE_PRINCIPLE_POWER_BLOC_THIRD
+}
+
+add_cohesion_percent = {
+	global = ADD_COHESION_PERCENT
+	global_neg = ADD_COHESION_PERCENT_NEG
+	first = ADD_COHESION_PERCENT_FIRST
+	first_neg = ADD_COHESION_PERCENT_FIRST_NEG
+	third = ADD_COHESION_PERCENT_THIRD
+	third_neg = ADD_COHESION_PERCENT_THIRD_NEG
+}
+
+add_cohesion_number = {
+	global = ADD_COHESION_NUMBER
+	global_neg = ADD_COHESION_NUMBER_NEG
+	first = ADD_COHESION_NUMBER_FIRST
+	first_neg = ADD_COHESION_NUMBER_FIRST_NEG
+	third = ADD_COHESION_NUMBER_THIRD
+	third_neg = ADD_COHESION_NUMBER_THIRD_NEG
+}
+
+add_leverage  = {
+	global = ADD_LEVERAGE
+	global_neg = ADD_LEVERAGE_NEG
+	first = ADD_LEVERAGE_FIRST
+	first_neg = ADD_LEVERAGE_FIRST_NEG
+	third = ADD_LEVERAGE_THIRD
+	third_neg = ADD_LEVERAGE_THIRD_NEG
+}
+
+leave_power_bloc = {
+	global = LEAVE_POWER_BLOC_EFFECT
+	global_neg = LEAVE_POWER_BLOC_EFFECT_NEG
+	first = LEAVE_POWER_BLOC_EFFECT_FIRST
+	first_neg = LEAVE_POWER_BLOC_EFFECT_FIRST_NEG
+	third = LEAVE_POWER_BLOC_EFFECT_THIRD
+	third_neg = LEAVE_POWER_BLOC_EFFECT_THIRD_NEG
+}
+
+destroy_power_bloc = {
+	global = DESTROY_POWER_BLOC
+	global_neg = DESTROY_POWER_BLOC_NEG
+	first = DESTROY_POWER_BLOC_FIRST
+	first_neg = DESTROY_POWER_BLOC_FIRST_NEG
+	third = DESTROY_POWER_BLOC_THIRD
+	third_neg = DESTROY_POWER_BLOC_THIRD_NEG
+}
+
+add_power_bloc_mandate = {
+	global = ADD_POWER_BLOC_MANDATE
+	global_neg = ADD_POWER_BLOC_MANDATE_NEG
+	first = ADD_POWER_BLOC_MANDATE_FIRST
+	first_neg = ADD_POWER_BLOC_MANDATE_FIRST_NEG
+	third = ADD_POWER_BLOC_MANDATE_THIRD
+	third_neg = ADD_POWER_BLOC_MANDATE_THIRD_NEG
+}
+
+change_power_bloc_name = {
+	global = CHANGE_POWER_BLOC_NAME
+	first = CHANGE_POWER_BLOC_NAME_FIRST
+	third = CHANGE_POWER_BLOC_NAME_THIRD
+}
