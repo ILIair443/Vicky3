@@ -1,0 +1,25 @@
+﻿### Puerto Rico character template file ###
+
+# Puerto Rico - PCO
+
+### Royals
+
+PCO_miguel_de_la_torre = {
+    # Miguel de la Torre y Pando, 1st Count of Torre-Pando
+    first_name = "Miguel"
+    last_name = "de_la_Torre"
+    historical = yes
+    birth_date = 1786.12.13
+    ruler = yes
+    is_general = yes
+    culture = cu:spanish
+    religion = rel:catholic
+    interest_group = ig_armed_forces
+    ideology = ideology_royalist
+    home_region = STATE_PUERTO_RICO
+    traits = {
+        experienced_colonial_administrator
+        special_character_colonial_military
+        meticulous
+    }
+}

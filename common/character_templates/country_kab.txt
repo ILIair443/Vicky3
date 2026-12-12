@@ -1,0 +1,16 @@
+﻿KAB_akbar_barakzai = {
+	# Wazir Akbar Khan
+	first_name = "Akbar"
+	last_name = "Barakzai"
+	historical = yes
+	age = 20
+	heir = yes
+	culture = cu:pashtun
+	religion = rel:sunni
+	interest_group = ig_armed_forces
+	ideology = ideology_traditionalist
+	home_region = STATE_KABUL
+	traits = {
+		ambitious
+	}
+}

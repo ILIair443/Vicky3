@@ -1,0 +1,32 @@
+﻿WAD_izz_ad_din_al__abbas = {
+	# 'Izz ad-Din Muhammad al-Sharif ibn Salih Derret
+	first_name = "Izz_ad-Din"
+	last_name = "al-_Abbas"
+	historical = yes
+	ruler = yes
+	culture = cu:fur
+	religion = rel:sunni
+	# unknown age
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_WADDAI
+	traits = {
+		persistent
+	}
+}
+WAD_ali_al__abbas = {
+	# 'Ali ibn Muhammad
+	first_name = "Ali"
+	last_name = "al-_Abbas"
+	historical = yes
+	heir = yes
+	culture = cu:fur
+	religion = rel:sunni
+	# unknown age
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_WADDAI
+	traits = {
+		cautious
+	}
+}

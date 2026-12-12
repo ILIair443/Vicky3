@@ -1,0 +1,15 @@
+﻿LAH_muhsin_al_abdali = {
+	# Muhsin ibn al-Fadl al-'Abdali, Sultan Abdali
+	first_name = "Muhsin"
+	last_name = "al_Abdali"
+	historical = yes
+	age = 36 # Uncertain
+	ruler = yes
+	culture = cu:yemenite
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_YEMEN
+	traits = {
+	}
+}

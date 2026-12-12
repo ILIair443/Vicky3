@@ -1,0 +1,40 @@
+﻿### Burma character template file ###
+
+# Burma - BUR
+
+### Royals
+
+BUR_bagyidaw_konbaung = {
+    # Bagyidaw of Burma
+    first_name = "Bagyidaw"
+    last_name = "Konbaung"
+    dna = dna_king_bagyidaw
+    historical = yes
+    birth_date = 1784.7.23
+    ruler = yes
+    culture = cu:burmese
+    religion = rel:theravada
+    interest_group = ig_landowners
+    ideology = ideology_traditionalist
+    home_region = STATE_MANDALAY
+    traits = {
+        reckless
+    }
+}
+
+BUR_tharrawaddy_konbaung = {
+    # Tharrawaddy
+    first_name = "Tharrawaddy"
+    last_name = "Konbaung"
+    historical = yes
+    birth_date = 1787.3.14
+    heir = yes
+    culture = cu:burmese
+    religion = rel:theravada
+    interest_group = ig_landowners
+    ideology = ideology_traditionalist
+    home_region = STATE_MANDALAY
+    traits = {
+        ambitious
+    }
+}

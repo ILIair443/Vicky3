@@ -1,0 +1,17 @@
+﻿BRE_johann_smidt = {
+	# Johann Smidt, mayor of the second line in Bremen from 1821 to 1857.
+	first_name = "Johann"
+	last_name = "Smidt"
+	historical = yes
+	age = 63
+	ruler = yes
+	ig_leader = yes
+	culture = cu:north_german
+	religion = rel:protestant
+	interest_group = ig_petty_bourgeoisie
+	ideology = ideology_moderate
+	home_region = STATE_ELBE
+	traits = {
+		bigoted
+	}
+}

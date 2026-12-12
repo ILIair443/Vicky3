@@ -1,0 +1,30 @@
+﻿WLD_george_von_waldeck_und_pyrmont = {
+	first_name = George
+	last_name = "von_Waldeck_und_Pyrmont"
+	historical = yes
+	age = 45
+	ruler = yes
+	culture = cu:north_german
+	religion = rel:protestant
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_HESSE
+	on_created = {
+		set_variable = is_married
+	}
+}
+WLD_george_victor_von_waldeck_und_pyrmont = {
+	first_name = George-Victor
+	last_name = "von_Waldeck_und_Pyrmont"
+	historical = yes
+	age = 4
+	heir = yes
+	culture = cu:north_german
+	religion = rel:protestant
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_HESSE
+	traits = {
+		trait_child
+	}
+}

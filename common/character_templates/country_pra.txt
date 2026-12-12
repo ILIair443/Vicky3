@@ -1,0 +1,31 @@
+﻿### Grao Para character template file ###
+
+PRA_Manuel_Lopes = {
+	# general for starting Grao Para army
+	first_name = "Manuel"
+	last_name = "Lopes"
+	historical = yes
+	birth_date = 1780.1.4
+	is_general = yes
+	commander_rank = 1
+	culture = cu:amazonic
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_reformer
+	home_region = STATE_AMAZONAS
+	traits = {
+		brave
+		basic_defensive_strategist
+		stalwart_defender
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:PRA
+			c:PRA ?= THIS
+		}
+		role = general
+		earliest_usage_date = 1836.1.1
+		latest_usage_date = 1850.1.1
+		#guaranteed to spawn if possible
+	}
+}

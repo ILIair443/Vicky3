@@ -1,0 +1,46 @@
+﻿SOK_muhammed_bello_dan_fodio = {
+	first_name = "Muhammed_Bello"
+	last_name = "dan_Fodio"
+	historical = yes
+	birth_date = 1781.11.3
+	ruler = yes
+	culture = cu:fulbe
+	religion = rel:sunni
+	interest_group = ig_devout
+	ideology = ideology_moderate
+	home_region = STATE_HAUSALAND
+	traits = {
+		tactful
+	}
+}
+SOK_abu_bakr_atiku_dan_fodio = {
+	# Abu Bakr Atiku dan Shehu
+	first_name = Abu_Bakr_Atiku
+	last_name = "dan_Fodio"
+	historical = yes
+	age = 54
+	heir = yes
+	culture = cu:fulbe
+	religion = rel:sunni
+	interest_group = ig_devout
+	ideology = ideology_traditionalist
+	home_region = STATE_HAUSALAND
+	traits = {
+		arrogant
+	}
+}
+SOK_nana_asmau_dan_fodio = {
+	first_name = "Nana_Asmau"
+	last_name = "dan_Fodio"
+	female = yes
+	historical = yes
+	age = 43
+	ig_leader = yes
+	culture = cu:fulbe
+	religion = rel:sunni
+	interest_group = ig_intelligentsia
+	home_region = STATE_HAUSALAND
+	traits = {
+		persistent
+	}
+}

@@ -1,0 +1,21 @@
+﻿UBD_carl_magnus_von_der_pahlen = {
+	first_name = Carl_Magnus
+	last_name = von_der_Pahlen
+	historical = yes
+	birth_date = 1779.2.19
+	ruler = yes
+	is_general = yes
+	commander_rank = commander_rank_3
+	hq = region_eastern_europe
+	culture = cu:east_german
+	religion = rel:protestant
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_RIGA
+	traits = {
+		traditionalist_commander bigoted ambitious
+	}
+	on_created = {
+		set_variable = is_married
+	}
+}

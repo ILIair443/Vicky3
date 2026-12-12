@@ -1,0 +1,18 @@
+﻿SEQ_john_jolly = {
+	# John Jolly, leader of the Cherokee Nation-West
+	first_name = "John"
+	last_name = "Jolly"
+	historical = yes
+	age = 73 # birth year variously listed as both 1763 and 1770
+	ruler = yes
+	culture = cu:cherokee
+	religion = rel:protestant
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_OKLAHOMA
+	traits = {
+		charismatic
+		innovative
+		basic_diplomat
+	}
+}

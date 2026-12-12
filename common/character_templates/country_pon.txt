@@ -1,0 +1,31 @@
+﻿PON_osman_alkadrie = {
+	# Sultan Osman Alkadrie
+	first_name = "Osman"
+	last_name = "Alkadrie"
+	historical = yes
+	birth_date = 1782.1.5 # reigned from 1819–1855, birth date unknown
+	ruler = yes
+	culture = cu:bornean
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_WEST_BORNEO
+	traits = {
+	}
+}
+PON_hamid_alkadrie = {
+	# Sultan Hamid Alkadrie
+	first_name = "Hamid"
+	last_name = "Alkadrie"
+	historical = yes
+	birth_date = 1825.9.2 # reigned from 1855–1872, birth date unknown
+	heir = yes
+	culture = cu:bornean
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_WEST_BORNEO
+	traits = {
+		trait_child
+	}
+}

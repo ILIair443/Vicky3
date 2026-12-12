@@ -1,0 +1,17 @@
+﻿TRI_mahmud_raif_pasha = {
+	# Mahmud Raif Pasha, 2nd Ottoman governor of post-Karamanli Tripolitania
+	first_name = "Mahmud_Raif"
+	last_name = "Pasha"
+	historical = yes
+	age = 40 # no idea what his age was
+	ruler = yes
+	is_general = yes
+	culture = cu:turkish
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_TRIPOLI
+	traits = {
+		cautious
+	}
+}

@@ -1,0 +1,32 @@
+﻿NEJ_faisal_al_saud = {
+	# Faisal bin Turki bin Abdullah Al Saud
+	first_name = "Faisal"
+	last_name = "al_Saud"
+	historical = yes
+	age = 51
+	ruler = yes
+	culture = cu:bedouin
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_NEJD
+	traits = {
+		ambitious
+	}
+}
+NEJ_saud_al_saud = {
+	# Saud bin Faisal bin Turki
+	first_name = "Saud"
+	last_name = "al_Saud"
+	historical = yes
+	age = 5 # I acutally don't know when he was born, but he died in 1875 and he was older than a brother who was born in 1845.
+	heir = yes
+	culture = cu:bedouin
+	religion = rel:sunni
+	interest_group = ig_devout
+	ideology = ideology_traditionalist
+	home_region = STATE_NEJD
+	traits = {
+		trait_child
+	}
+}

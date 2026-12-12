@@ -1,0 +1,23 @@
+﻿### Ryukyu character template file ###
+
+# Ryukyu - RYU
+
+### Rulers
+
+RYU_sho_iku = {
+    # Shō Iku
+    first_name = "Iku"
+    last_name = "ShO_"
+    historical = yes
+    birth_date = 1813.8.19
+    ruler = yes
+    culture = cu:ryukyuan
+    religion = rel:confucian
+    interest_group = ig_devout
+    ideology = ideology_reformer
+    home_region = STATE_RYUKYU_ISLANDS
+    traits = {
+        erudite
+        pious
+    }
+}

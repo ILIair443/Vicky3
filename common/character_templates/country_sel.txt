@@ -1,0 +1,30 @@
+﻿SEL_muhammad_shah_opu_daeng_celak = {
+	# Sultan Muhammad Shah ibni Almarhum Sultan Ibrahim Shah
+	first_name = "Muhammad_Shah"
+	last_name = "Opu_Daeng_Celak"
+	historical = yes
+	birth_date = 1772.2.6
+	ruler = yes
+	culture = cu:malay
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_MALAYA
+	traits = {
+	}
+}
+SEL_abdul_samad_opu_daeng_celak = {
+	# Sultan Abdul Samad ibni Almarhum Raja Abdullah
+	first_name = "Abdul_Samad"
+	last_name = "Opu_Daeng_Celak"
+	historical = yes
+	birth_date = 1804.3.3
+	heir = yes
+	culture = cu:malay
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_MALAYA
+	traits = {
+	}
+}

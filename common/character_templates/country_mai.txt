@@ -1,0 +1,14 @@
+﻿MAI_mizrab_ming = {
+	first_name = "Mizrab"
+	last_name = "Ming"
+	historical = yes
+	age = 58 # complete guesswork
+	ruler = yes
+	culture = cu:uzbek
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_BALKH
+	traits = {
+	}
+}

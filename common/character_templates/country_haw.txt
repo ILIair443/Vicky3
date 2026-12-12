@@ -1,0 +1,54 @@
+﻿### Hawaii character template file ###
+
+## Rulers
+HAW_kamehameha_iii = {
+	# Kamehameha III
+	first_name = "Kamehameha"
+	last_name = "Kamehameha"
+	historical = yes
+	age = 22
+	ruler = yes
+	culture = cu:hawaiian
+	religion = rel:protestant
+	interest_group = ig_intelligentsia
+	ideology = ideology_pacifist
+	home_region = STATE_HAWAIIAN_ISLANDS
+	traits = {
+		direct
+		innovative
+	}
+}
+
+HAW_kamehameha_iv = {
+	# Kamehameha IV
+	first_name = "Kamehameha"
+	last_name = "Kamehameha"
+	historical = yes
+	age = 2
+	heir = yes
+	culture = cu:hawaiian
+	religion = rel:protestant
+	interest_group = ig_landowners
+	ideology = ideology_theocrat
+	home_region = STATE_HAWAIIAN_ISLANDS
+	traits = {
+		trait_child
+	}
+}
+
+## IG Leaders
+HAW_asa_thurston = {
+	# Asa Thurston
+	first_name = "Asa"
+	last_name = "Thurston"
+	historical = yes
+	birth_date = 1787.10.12
+	ig_leader = yes
+	culture = cu:yankee
+	interest_group = ig_devout
+	ideology = ideology_theocrat
+	home_region = STATE_MASSACHUSETTS
+	traits = {
+		reserved
+	}
+}

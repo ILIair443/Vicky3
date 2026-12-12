@@ -1,0 +1,38 @@
+﻿### Tunisia character template file ###
+
+# Tunis - TUN
+
+TUN_mustafa_ibn_mahmud = {
+	# Mustafa ibn Mahmud
+	first_name = "Mustafa"
+	last_name = "al_Husaini"
+	historical = yes
+	age = 50
+	ruler = yes
+	culture = cu:maghrebi
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_TUNISIA
+	traits = {
+		reserved
+	}
+}
+
+TUN_ahmad_al_husaini = {
+	# Abmad I ibn Mustafa
+	first_name = "Ahmad"
+	last_name = "al_Husaini"
+	dna = dna_ahmad_i_ibn_mustafa
+	historical = yes
+	age = 31
+	heir = yes
+	culture = cu:maghrebi
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_TUNISIA
+	traits = {
+		ambitious
+	}
+}

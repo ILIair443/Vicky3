@@ -1,0 +1,113 @@
+﻿### Texas character template file ###
+
+# Texas - TEX
+
+TEX_david_burnet = {
+    first_name = "David"
+    last_name = "Burnet"
+    dna = dna_david_burnet
+    historical = yes
+    age = 48
+    ruler = yes
+    ig_leader = yes
+    culture = cu:yankee
+    religion = rel:protestant
+    interest_group = ig_petty_bourgeoisie
+    ideology = ideology_moderate
+    home_region = STATE_TEXAS
+    traits = {
+        imperious
+    }
+}
+
+TEX_samuel_houston = {
+    first_name = "Samuel"
+    last_name = "Houston"
+    dna = dna_sam_houston
+    historical = yes
+    age = 43
+    ig_leader = yes
+    is_general = yes
+    culture = cu:dixie
+    religion = rel:protestant
+    interest_group = ig_rural_folk
+    ideology= ideology_moderate
+    home_region = STATE_TEXAS
+    traits = {
+        experienced_defensive_strategist
+        experienced_political_operator
+        cautious
+    }
+}
+
+TEX_mirabeau_lamar = {
+    first_name = "Mirabeau"
+    last_name = "Lamar"
+    dna = dna_mirabeau_lamar
+    historical = yes
+    age = 38
+    ig_leader = yes
+    culture = cu:dixie
+    religion = rel:protestant
+    interest_group = ig_landowners
+    ideology = ideology_jingoist_leader
+    home_region = STATE_TEXAS
+    traits = {
+    }
+}
+
+TEX_thomas_jefferson_rusk = {
+    first_name = "Thomas_Jefferson"
+    last_name = "Rusk"
+    dna = dna_thomas_jefferson_rusk
+    historical = yes
+    age = 33
+    ig_leader = yes
+    culture = cu:dixie
+    religion = rel:protestant
+    interest_group = ig_armed_forces
+    ideology = ideology_moderate
+    home_region = STATE_TEXAS
+    traits = {
+    }
+}
+
+### Military Commanders
+
+# Generals
+
+TEX_William_Travis = {
+    first_name = "William"
+    last_name = "Travis"
+    historical = yes
+    age = 26
+    # William Travis
+    is_general = yes
+    culture = cu:dixie
+    religion = rel:protestant
+    interest_group = ig_armed_forces
+    home_region = STATE_TEXAS
+    traits = {
+        persistent
+        stalwart_defender
+    }
+
+}
+# Admirals
+TEX_Charles_Edward_Hawkins = {
+    first_name = "Charles"
+    last_name = "Hawkins"
+    historical = yes
+    birth_date = 1802.2.5 # only year known
+    # Charles Edward Hawkins
+    is_admiral = yes
+    culture = cu:dixie
+    religion = rel:protestant
+    interest_group = ig_armed_forces
+    ideology = ideology_moderate
+    home_region = STATE_TEXAS
+    traits = {
+        convoy_raider_commander
+        direct
+    }
+}

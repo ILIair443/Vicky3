@@ -1,0 +1,34 @@
+﻿### Ladakh character template file ###
+
+LAD_tsepal_dondup_namgyal_template = {
+    first_name = Tsepal_Dondup
+    last_name = Namgyal
+    historical = yes
+    birth_date = 1791.1.5 # Unknown
+    # Tsepal Dondup Namgyal
+    ruler = yes
+    culture = cu:tibetan
+    religion = rel:gelugpa
+    interest_group = ig_landowners
+    ideology = ideology_traditionalist
+    home_region = STATE_KASHMIR
+    traits = {
+    }
+}
+
+LAD_kunga_namgyal_template = {
+    first_name = Kunga
+    last_name = Namgyal
+    historical = yes
+    birth_date = 1824.1.5 # Unknown
+    # Kunga Namgyal
+    heir = yes
+    culture = cu:tibetan
+    religion = rel:gelugpa
+    interest_group = ig_landowners
+    ideology = ideology_traditionalist
+    home_region = STATE_KASHMIR
+    traits = {
+        trait_child
+    }
+}

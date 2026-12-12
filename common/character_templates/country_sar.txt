@@ -1,0 +1,97 @@
+﻿SAR_alessandro_di_saluzzo = {
+	first_name = Alessandro
+	last_name = "Di_Saluzzo"
+	historical = yes
+	birth_date = 1775.10.12
+	ig_leader = yes
+	is_general = yes
+	culture = cu:north_italian
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_royalist
+	home_region = STATE_PIEDMONT
+	traits = {
+		surveyor
+		tactful
+	}
+}
+SAR_massimo_d_azeglio = {
+	first_name = Massimo
+	last_name = "d_Azeglio"
+	historical = yes
+	birth_date = 1798.10.24
+	ig_leader = yes
+	culture = cu:north_italian
+	religion = rel:catholic
+	interest_group = ig_intelligentsia
+	ideology = ideology_radical
+	home_region = STATE_PIEDMONT
+	traits = {
+		inspirational_orator
+		romantic
+		persistent
+	}
+}
+SAR_lodovico_sauli_d_igliano = {
+	first_name = Lodovico
+	last_name = "Sauli_d_Igliano"
+	historical = yes
+	birth_date = 1787.11.10
+	ig_leader = yes
+	culture = cu:north_italian
+	religion = rel:catholic
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_PIEDMONT
+	traits = {
+		experienced_diplomat
+		meticulous
+		imperious
+	}
+}
+SAR_clemente_solaro_della_margarita = {
+	first_name = Clemente
+	last_name = "Solaro_della_Margarita"
+	historical = yes
+	birth_date = 1792.11.21
+	ig_leader = yes
+	culture = cu:north_italian
+	religion = rel:catholic
+	interest_group = ig_devout # not a man of the cloth, but strongly aligned with the Catholic right
+	ideology = ideology_royalist
+	home_region = STATE_PIEDMONT
+	traits = {
+		basic_diplomat
+		pious
+		persistent
+	}
+}
+SAR_emanuele_pes = {
+	first_name = Emanuele
+	last_name = Pes
+	historical = yes
+	age = 59
+	is_general = yes
+	culture = cu:north_italian
+	religion = rel:catholic
+	interest_group = ig_landowners
+	home_region = STATE_PIEDMONT
+	traits = {
+		basic_diplomat
+	}
+}
+SAR_giuseppe_albini = {
+	first_name = "Giuseppe"
+	last_name = "Albini"
+	historical = yes
+	age = 56
+	# Sea
+	is_admiral = yes
+	culture = cu:north_italian
+	religion = rel:catholic
+	home_region = STATE_PIEDMONT
+	traits = {
+		experienced_naval_commander
+		# 	war_college
+	}
+}

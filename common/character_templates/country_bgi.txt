@@ -1,0 +1,15 @@
+﻿BGI__uthman_burkomanda_kenga = {
+	#  'Uthman Burkomanda III al-Kabir ("the Great")
+	first_name = "_Uthman_Burkomanda"
+	last_name = "Kenga"
+	historical = yes
+	ruler = yes
+	culture = cu:baguirmi
+	religion = rel:sunni
+	# unknown age
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_CHAD
+	traits = {
+	}
+}

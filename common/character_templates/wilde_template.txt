@@ -1,0 +1,31 @@
+﻿canonic_wilde_character_template = {
+	first_name = Oscar
+	last_name = Wilde
+	female = no
+	dna = dna_oscar_wilde
+	historical = yes
+	birth_date = 1854.10.16
+	culture = cu:british
+	religion = rel:protestant
+	interest_group = ig_intelligentsia
+	home_region = STATE_LEINSTER
+	traits = {
+		romantic
+	}
+}
+
+dynamic_wilde_character_template = {
+	first_name = Oscar
+	last_name = culture
+	female = no
+	dna = dna_oscar_wilde
+	historical = yes
+	birth_date = 1854.10.16
+	culture = primary_culture
+	religion = random
+	interest_group = ig_intelligentsia
+	home_region = STATE_LEINSTER
+	traits = {
+		romantic
+	}
+}

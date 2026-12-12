@@ -1,0 +1,32 @@
+﻿SIK_tsugphud_namgyal = {
+	# Tsugphud Namgyal
+	first_name = "Tsugphud"
+	last_name = "Namgyal"
+	historical = yes
+	age = 51
+	ruler = yes
+	culture = cu:tibetan
+	religion = rel:gelugpa
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_EASTERN_HIMALAYAS
+	traits = {
+		arrogant
+	}
+}
+SIK_sidkeong_namgyal = {
+	# Sidkeong Namgyal
+	first_name = "Sidkeong"
+	last_name = "Namgyal"
+	historical = yes
+	age = 17
+	heir = yes
+	culture = cu:tibetan
+	religion = rel:gelugpa
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_EASTERN_HIMALAYAS
+	traits = {
+		reserved
+	}
+}

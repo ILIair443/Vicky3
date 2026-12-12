@@ -1,0 +1,32 @@
+﻿NEP_rajendra_bikram_shah = {
+	# Rajendra Bikram Shah
+	first_name = "Rajendra_Bikram"
+	last_name = "Shah"
+	historical = yes
+	age = 23
+	ruler = yes
+	culture = cu:nepali
+	religion = rel:hindu
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_HIMALAYAS
+	traits = {
+		reserved
+	}
+}
+NEP_surendra_bikram_shah = {
+	# Surendra Bikram Shah
+	first_name = "Surendra_Bikram"
+	last_name = "Shah"
+	historical = yes
+	age = 5
+	heir = yes
+	culture = cu:nepali
+	religion = rel:hindu
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_HIMALAYAS
+	traits = {
+		trait_child
+	}
+}

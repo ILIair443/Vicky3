@@ -1,0 +1,108 @@
+﻿### Netherlands character template file ###
+
+# Netherlands - NET
+
+NET_willem_i_van_oranje_nassau = {
+	# King William I of the Netherlands
+	first_name = "Willem"
+	last_name = "van_Oranje-Nassau"
+	dna = dna_king_william_01
+	historical = yes
+	age = 64
+	ruler = yes
+	culture = cu:dutch
+	religion = rel:protestant
+	interest_group = ig_petty_bourgeoisie
+	ideology = ideology_royalist
+	home_region = STATE_HOLLAND
+	traits = {
+		romantic
+	}
+}
+
+NET_willem_ii_van_oranje_nassau = {
+	first_name = "Willem"
+	last_name = "van_Oranje-Nassau"
+	historical = yes
+	age = 44
+	heir = yes
+	culture = cu:dutch
+	religion = rel:protestant
+	interest_group = ig_intelligentsia
+	ideology = ideology_reformer
+	home_region = STATE_HOLLAND
+	traits = {
+		persistent
+	}
+	on_created = {
+		set_variable = is_married
+	}
+}
+
+NET_david_hendrik_chasse = { # General
+	first_name = David_Hendrik
+	last_name = Chasse
+	historical = yes
+	age = 71
+	is_general = yes
+	culture = cu:dutch
+	religion = rel:protestant
+	home_region = STATE_HOLLAND
+	traits = {
+		wrathful
+		wounded # Right upper arm
+	}
+}
+
+NET_engelbertus_lucas = { # Admiral
+	 first_name = Engelbertus
+	 last_name = Lucas
+	 historical = yes
+	 age = 51
+	is_admiral = yes
+	 commander_rank = commander_rank_2
+	 culture = cu:dutch
+	 religion = rel:protestant
+	 home_region = STATE_HOLLAND
+	 traits = {
+		 experienced_naval_commander
+		 wrathful
+	}
+}
+
+NET_johan_rudolph_thorbecke = {
+    first_name = Johan_Rudolph
+    last_name = Thorbecke
+    female = no
+    historical = yes
+    birth_date = 1798.1.14
+    culture = cu:dutch
+    religion = rel:protestant
+    interest_group = ig_petty_bourgeoisie
+    ideology = ideology_liberal_leader
+    home_region = STATE_HOLLAND
+    traits = {
+        erudite
+        persistent
+        ambitious
+    }
+    interest_group_leader_usage = {
+        country_trigger = {
+            exists = c:NET
+            c:NET ?= THIS
+        }
+        interest_group_trigger = {
+            is_interest_group_type = ig_petty_bourgeoisie
+            NOR = {
+				has_variable = communist_ig_var
+				has_variable = chose_vanguardism
+				has_variable = chose_fascism
+				has_variable = chose_conservatism
+				has_variable = chose_ethno_nationalism
+			}
+        }
+        earliest_usage_date = 1844.1.1
+        latest_usage_date = 1871.1.4 # start of the third Thorbecke cabinet
+        #guaranteed to spawn if possible
+    }
+}

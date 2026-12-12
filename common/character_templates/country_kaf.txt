@@ -1,0 +1,26 @@
+﻿KAF_mastan_khan = {
+	# Non-historical character
+	first_name = "Mastan"
+	last_name = "Khan"
+	age = 57
+	ruler = yes
+	culture = cu:kho
+	religion = rel:hindu
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	traits = {
+	}
+}
+KAF_baram_khan = {
+	# Non-historical character
+	first_name = "Baram"
+	last_name = "Khan"
+	age = 15
+	heir = yes
+	culture = cu:kho
+	religion = rel:hindu
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	traits = {
+	}
+}

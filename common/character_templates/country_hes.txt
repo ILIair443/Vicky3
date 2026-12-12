@@ -1,0 +1,39 @@
+﻿HES_ludwig_ii_von_hessen_darmstadt = {
+	# Louis II, Grand Duke of Hesse
+	first_name = "Ludwig"
+	last_name = "von_Hessen-Darmstadt"
+	historical = yes
+	age = 59
+	ruler = yes
+	culture = cu:north_german
+	religion = rel:protestant
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_HESSE
+	traits = {
+		reserved
+		expensive_tastes
+	}
+	on_created = {
+		set_variable = is_married
+	}
+}
+HES_ludwig_iii_von_hessen_darmstadt = {
+	# Louis III, Grand Duke of Hesse. You'll never guess what his successor's name was!
+	first_name = Ludwig
+	last_name = "von_Hessen-Darmstadt"
+	historical = yes
+	age = 30
+	heir = yes
+	culture = cu:north_german
+	religion = rel:protestant
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_HESSE
+	traits = {
+		tactful
+	}
+	on_created = {
+		set_variable = is_married
+	}
+}

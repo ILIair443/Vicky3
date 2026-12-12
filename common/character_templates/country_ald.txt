@@ -1,0 +1,191 @@
+﻿### Algeria character template file ###
+
+# Ait Abbas - AIT
+# Constantine - CON
+# Mascara - MAS
+# Touggourt - TUG
+
+# Ait Abbas
+
+AIT_ahmed_al_mokrani = {
+	# Ahmed Mokrani
+	first_name = "Ahmed"
+	last_name = "al-Mokrani"
+	dna = dna_ahmed_mokrani
+	historical = yes
+	birth_date = 1789.2.8 # complete guesswork
+	ruler = yes
+	is_general = yes
+	culture = cu:berber
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_CONSTANTINE
+	traits = {
+		basic_defensive_strategist
+		tactful
+	}
+}
+
+AIT_mohamed_al_mokrani = {
+	# Sheikh El Mokrani. Third son of Ahmed Mokrani, but famous for his later leadership during the Kabyle rebellion.
+	first_name = "Mohamed"
+	last_name = "al-Mokrani"
+	dna = dna_mohamed_mokrani
+	historical = yes
+	birth_date = 1815.3.7 # only year known
+	heir = yes
+	culture = cu:berber
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_CONSTANTINE
+	traits = {
+		brave
+		popular_commander
+		experienced_offensive_planner
+	}
+}
+
+# Constantine
+
+CON_ahmed_bey_ben_mohamed_cherif = {
+	# Ahmed Bey ben Mohamed Chérif
+	first_name = Ahmed
+	last_name = ben_Mohamed_Sherif
+	dna = dna_ahmed_bey
+	historical = yes
+	birth_date = 1784.5.2 # exact date unknown
+	is_general = yes
+	ruler = yes
+	culture = cu:maghrebi
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_reformer
+	home_region = STATE_CONSTANTINE
+	traits = {
+		ambitious
+		persistent
+		basic_diplomat
+	}
+}
+
+CON_ali_ben_aissa = {
+	# Ali ben Aïssa
+	first_name = Ali
+	last_name = ben_Aissa
+	dna = dna_ali_ben_aissa
+	historical = yes
+	birth_date = 1796.2.1 # date unknown
+	is_general = yes
+	ig_leader = yes
+	culture = cu:berber
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_reformer
+	home_region = STATE_CONSTANTINE
+	traits = {
+		cruel
+		surveyor
+		mountain_commander
+	}
+}
+
+# Mascara
+
+MAS_abdelkader_el_djezairi = {
+	# Emir Abdelkader
+	first_name = "Abdelkader"
+	last_name = "El_Djezairi"
+	historical = yes
+	birth_date = 1808.9.6
+	ruler = yes
+	is_general = yes
+	culture = cu:maghrebi
+	religion = rel:sunni
+	interest_group = ig_devout
+	ideology = ideology_moderate
+	home_region = STATE_ORAN
+	traits = {
+		charismatic
+		pious
+		experienced_defensive_strategist
+	}
+}
+MAS_mustapha_el_djezairi = {
+	# Emir Mustapha, brother of Abdelkader and ruler of Titteri
+	first_name = "Mustapha"
+	last_name = "El_Djezairi"
+	dna = dna_abdelkader_ibn_muhieddine
+	historical = yes
+	birth_date = 1814.2.1 # Only year known
+	heir = yes
+	is_general = yes
+	culture = cu:maghrebi
+	religion = rel:sunni
+	interest_group = ig_devout
+	ideology = ideology_moderate
+	home_region = STATE_ORAN
+	traits = {
+		ambitious
+		basic_offensive_planner
+	}
+}
+MAS_ahmed_bin_tayeb_bin_salem = {
+	# Ahmed bin Tayeb bin Salem, technically joined Abdelkader a year later, but eh.
+	first_name = "Ahmed"
+	last_name = "al-Debaisi"
+	historical = yes
+	birth_date = 1802.1.7 # Only year known
+	is_general = yes
+	ig_leader = yes
+	culture = cu:maghrebi
+	religion = rel:sunni
+	interest_group = ig_armed_forces
+	ideology = ideology_traditionalist
+	home_region = STATE_ORAN
+	traits = {
+		brave
+		pious
+		pillager
+	}
+}
+
+# Touggourt
+
+TUG_sultan_abd_al_rahman = {
+    # Sultan Abd al-Rahman
+    first_name = "Abd_al-Rahman"
+	last_name = "Banu_Djellab"
+	historical = yes
+	birth_date = 1825.12.24 # approximate
+	heir = yes
+	culture = cu:berber
+    religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_EAST_SAHARA
+	traits = {
+		trait_child
+	}
+}
+
+TUG_lalla_aisha = {
+	# Lalla Aisha, regent and mother of Abd al-Rahman
+	first_name = "Lalla_Aisha"
+	last_name = "Ben-Gana"
+	female = yes
+	historical = yes
+	birth_date = 1801.2.3 # educated guess
+	ruler = yes
+	culture = cu:berber
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_EAST_SAHARA
+	traits = {
+		cruel
+		experienced_political_operator
+		opium_addiction # chew tekrouri everyday
+	}
+}

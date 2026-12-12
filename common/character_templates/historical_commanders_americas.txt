@@ -1,0 +1,353 @@
+﻿# Brazil - BRZ
+brz_admiral_inacio = {
+	first_name = Joaquim_Jose
+	last_name = Inacio
+	female = no
+	dna = dna_joaquim_jose_inacio
+	historical = yes
+	birth_date = 1808.8.1
+	commander_rank = default
+	culture = cu:brazilian
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_royalist
+	home_region = STATE_RIO_GRANDE_DO_SUL
+	traits = {
+		brave
+		pious
+		experienced_naval_commander
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:BRZ
+			c:BRZ ?= THIS
+		}
+		role = admiral
+		earliest_usage_date = 1836.1.1
+		latest_usage_date = 1870.1.1
+		#guaranteed to spawn if possible
+	}
+}
+brz_admiral_tamandare = {
+	first_name = Joaquim_Marques
+	last_name = Lisboa # Marquis of Tamandaré
+	female = no
+	dna = dna_joaquim_marques_lisboa
+	historical = yes
+	birth_date = 1807.12.13
+	commander_rank = default
+	culture = cu:brazilian
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_royalist
+	home_region = STATE_RIO_GRANDE_DO_SUL
+	traits = {
+		brave
+		experienced_naval_commander
+		dockyard_master
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:BRZ
+			c:BRZ ?= THIS
+		}
+		role = admiral
+		earliest_usage_date = 1847.1.1
+		latest_usage_date = 1870.1.1
+		#guaranteed to spawn if possible
+	}
+}
+
+brz_general_alves_de_lima_e_silva = {
+	first_name = Luis_2
+	last_name = Alves_de_Lima_e_Silva
+	female = no
+	dna = dna_alves_de_lima_e_silva
+	historical = yes
+	birth_date = 1803.8.25
+	commander_rank = default
+	culture = cu:brazilian
+	religion = rel:catholic
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_RIO_DE_JANEIRO
+	traits = {
+		surveyor
+		charismatic
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:BRZ
+			c:BRZ ?= THIS
+		}
+		role = general
+		earliest_usage_date = 1836.1.1
+		latest_usage_date = 1870.1.1
+		#guaranteed to spawn if possible
+	}
+}
+# Chile - CHL
+chl_admiral_prat = {
+	first_name = Arturo
+	last_name = Prat
+	female = no
+	dna = dna_prat
+	historical = yes
+	birth_date = 1848.4.3
+	commander_rank = default
+	culture = primary_culture # intentional
+	religion = rel:catholic
+	interest_group = ig_petty_bourgeoisie
+	ideology = ideology_reformer
+	home_region = STATE_SANTIAGO
+	traits = {
+		brave
+		innovative
+		experienced_naval_commander
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:CHL
+			c:CHL ?= THIS
+		}
+		role = admiral
+		earliest_usage_date = 1872.1.1
+		latest_usage_date = 1890.1.1
+		#guaranteed to spawn if possible
+	}
+}
+# Mexico - MEX
+mex_general_diaz = {
+	first_name = Porfirio
+	last_name = DIaz
+	female = no
+	dna = dna_porfirio_diaz
+	historical = yes
+	birth_date = 1830.9.15
+	commander_rank = default
+	culture = cu:mexican
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_reformer
+	home_region = STATE_OAXACA
+	traits = {
+		ambitious
+		basic_defensive_strategist
+		cruel
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:MEX
+			c:MEX ?= THIS
+		}
+		role = general
+		earliest_usage_date = 1860.1.1
+		latest_usage_date = 1890.1.1
+		#guaranteed to spawn if possible
+	}
+}
+mex_general_zaragoza = {
+	first_name = Ignacio
+	last_name = Zaragoza
+	female = no
+	dna = dna_ignacio_zaragoza
+	historical = yes
+	birth_date = 1829.3.24
+	commander_rank = default
+	culture = cu:mexican
+	religion = rel:catholic
+	interest_group = ig_petty_bourgeoisie
+	ideology = ideology_radical
+	home_region = STATE_TEXAS
+	traits = {
+		stalwart_defender
+		direct
+		celebrity_commander
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:MEX
+			c:MEX ?= THIS
+		}
+		role = general
+		earliest_usage_date = 1856.1.1
+		latest_usage_date = 1880.1.1
+		#guaranteed to spawn if possible
+	}
+}
+# Paraguay - PRG
+prg_general_aquino = {
+	first_name = Elizardo
+	last_name = Aquino
+	female = no
+	historical = yes
+	birth_date = 1825.2.5 # Only year known
+	commander_rank = default
+	culture = primary_culture # intentional
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_BAJO_PARAGUAY
+	traits = {
+		engineer
+		trench_rat
+		brave
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:PRG
+			c:PRG ?= THIS
+		}
+		role = general
+		earliest_usage_date = 1855.1.1
+		latest_usage_date = 1880.1.1
+		#guaranteed to spawn if possible
+	}
+}
+
+prg_general_bruguez = {
+	first_name = Jose_Maria
+	last_name = Bruguez
+	female = no
+	historical = yes
+	birth_date = 1827.6.7 # Only year known
+	commander_rank = default
+	culture = primary_culture # intentional
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_BAJO_PARAGUAY
+	traits = {
+		meticulous
+		experienced_artillery_commander
+		stalwart_defender
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:PRG
+			c:PRG ?= THIS
+		}
+		role = general
+		earliest_usage_date = 1858.1.1
+		latest_usage_date = 1880.1.1
+		#guaranteed to spawn if possible
+	}
+}
+
+prg_general_caballero = {
+	first_name = Bernardino
+	last_name = Caballero
+	female = no
+	historical = yes
+	birth_date = 1839.5.20
+	commander_rank = default
+	culture = primary_culture # intentional
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_BAJO_PARAGUAY
+	traits = {
+		experienced_political_operator
+		experienced_offensive_planner
+		brave
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:PRG
+			c:PRG ?= THIS
+		}
+		role = general
+		earliest_usage_date = 1863.1.1
+		latest_usage_date = 1890.1.1
+		#guaranteed to spawn if possible
+	}
+}
+
+prg_general_diaz = {
+	first_name = JosE__Eduvigis
+	last_name = DI_az
+	female = no
+	historical = yes
+	birth_date = 1833.10.17
+	commander_rank = default
+	culture = primary_culture # intentional
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_BAJO_PARAGUAY
+	traits = {
+		experienced_defensive_strategist
+		trench_rat
+		brave
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:PRG
+			c:PRG ?= THIS
+		}
+		role = general
+		earliest_usage_date = 1860.1.1
+		latest_usage_date = 1880.1.1
+		#guaranteed to spawn if possible
+	}
+}
+
+prg_admiral_meza = {
+	first_name = Pedro_Ignacio
+	last_name = Meza
+	female = no
+	historical = yes
+	birth_date = 1813.2.2 # only year known
+	commander_rank = default
+	culture = primary_culture # intentional
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_BAJO_PARAGUAY
+	traits = {
+		experienced_naval_commander
+		brave
+		reckless
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:PRG
+			c:PRG ?= THIS
+		}
+		role = admiral
+		earliest_usage_date = 1854.1.1
+		latest_usage_date = 1875.1.1
+		#guaranteed to spawn if possible
+	}
+}
+
+# Peru - PEU
+peu_admiral_grau = {
+	first_name = Miguel
+	last_name = Grau_Seminario
+	female = no
+	dna = dna_miguel_grau_seminario
+	historical = yes
+	birth_date = 1834.7.27
+	commander_rank = default
+	culture = primary_culture # intentional
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_reformer
+	home_region = STATE_CAJAMARCA
+	traits = {
+		brave
+		romantic
+		experienced_naval_commander
+	}
+	commander_usage = {
+		country_trigger = {
+			exists = c:PEU
+			c:PEU ?= THIS
+		}
+		role = admiral
+		earliest_usage_date = 1865.1.1
+		latest_usage_date = 1890.1.1
+		#guaranteed to spawn if possible
+	}
+}

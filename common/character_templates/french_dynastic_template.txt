@@ -1,0 +1,48 @@
+﻿dynamic_legitimist_ruler_template = {
+	first_name = Charles
+	last_name = de_Bourbon
+	female = no
+	ruler = yes
+	culture = cu:french
+	religion = rel:catholic
+	interest_group = ig_landowners
+	ideology = ideology_legitimist
+	traits = {
+	}
+	on_created = {
+		set_variable = legitimist_leader
+		set_variable = { name = dynasty_var value = flag:house_bourbon }
+	}
+}
+
+dynamic_bonapartist_ruler_template = {
+	first_name = Napoleon
+	last_name = Bonaparte
+	female = no
+	ruler = yes
+	culture = cu:french
+	religion = rel:catholic
+	interest_group = ig_armed_forces
+	ideology = ideology_bonapartist
+	traits = {
+	}
+	on_created = {
+		set_variable = { name = dynasty_var value = flag:house_bonaparte }
+	}
+}
+
+dynamic_orleanist_ruler_template = {
+	first_name = Louis
+	last_name = d_Orleans
+	female = no
+	ruler = yes
+	culture = cu:french
+	religion = rel:catholic
+	interest_group = ig_petty_bourgeoisie
+	ideology = ideology_orleanist
+	traits = {
+	}
+	on_created = {
+		set_variable = { name = dynasty_var value = flag:house_orleans }
+	}
+}

@@ -1,0 +1,30 @@
+﻿ORI_somanath_mohapatra = {
+	# Somanath Harichandan Mohapatra
+	first_name = "Somanath"
+	last_name = "Mohapatra"
+	historical = yes
+	ruler = yes
+	culture = cu:oriya
+	religion = rel:hindu
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_ORISSA
+	traits = {
+		cautious
+	}
+}
+ORI_braja_sundar_mohapatra = {
+	# Braja Sundar Harichandan Mohapatra
+	first_name = "Braja_Sundar"
+	last_name = "Mohapatra"
+	historical = yes
+	heir = yes
+	culture = cu:oriya
+	religion = rel:hindu
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_ORISSA
+	traits = {
+		trait_child
+	}
+}

@@ -1,0 +1,50 @@
+﻿HER_kamran_durrani = {
+	# Dost Mohammad Khan
+	first_name = "Kamran"
+	last_name = "Durrani"
+	historical = yes
+	age = 43 # complete guesswork
+	ruler = yes
+	culture = cu:pashtun
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_KANDAHAR
+	traits = {
+		expensive_tastes
+		hedonist
+		basic_political_operator
+	}
+}
+HER_nader_durrani = {
+	first_name = "Nader"
+	last_name = "Durrani"
+	historical = yes
+	age = 11 # Complete guesswork
+	heir = yes
+	culture = cu:pashtun
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_HERAT
+	traits = {
+	}
+}
+HER_yar_mohammed_alakozai = {
+	first_name = "Yar_Mohammed"
+	last_name = "Alakozai"
+	historical = yes
+	age = 48
+	ig_leader = yes
+	is_general = yes
+	culture = cu:pashtun
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_KANDAHAR
+	traits = {
+		ambitious
+		experienced_political_operator
+		traditionalist_commander
+	}
+}

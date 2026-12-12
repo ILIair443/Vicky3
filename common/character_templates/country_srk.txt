@@ -1,0 +1,31 @@
+﻿SRK_malikis_solikin_pakubuwana = {
+	# Pakubuwana VII
+	first_name = "Malikis_Solikin"
+	last_name = "Pakubuwana"
+	historical = yes
+	birth_date = 1796.7.28
+	ruler = yes
+	culture = cu:javan
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_CENTRAL_JAVA
+	traits = {
+	}
+}
+SRK_mustojo_pakubuwana = {
+	# Pakubuwana IX
+	first_name = "Mustojo"
+	last_name = "Pakubuwana"
+	historical = yes
+	birth_date = 1830.12.22
+	heir = yes
+	culture = cu:javan
+	religion = rel:sunni
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_CENTRAL_JAVA
+	traits = {
+		trait_child
+	}
+}
